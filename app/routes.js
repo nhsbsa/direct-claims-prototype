@@ -82,11 +82,11 @@ router.post('/switzerland-refund-2', function (req, res) {
   } else if (location === 'irish') {
     res.redirect('/app/views/login-search/new-person/add-travel-dates.html')
   } else if (location === 'other') {
-    res.redirect('/app/views/login-search/new-person/switzerland.html')
+    res.redirect('/app/views/login-search/new-person/family-member.html')
   } else if (location === 'dual') {
-    res.redirect('/app/views/login-search/new-person/switzerland.html')
+    res.redirect('/app/views/login-search/new-person/family-member.html')
    } else if (location === 'stateless') {
-    res.redirect('/app/views/login-search/new-person/switzerland.html')
+    res.redirect('/app/views/login-search/new-person/family-member.html')
    }
 })
 
